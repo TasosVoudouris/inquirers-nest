@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "editions": [
+    {
+      "book": "Group Theory Bible",
+      "slug": "group-theory",
+      "version": "clean-2026-12-07",
+      "date": "2026-12-07",
+      "pdf": "assets/pdfs/group-theory-clean-2026-12-07.pdf",
+      "source": null,
+      "doi": null,
+      "license": null,
+      "notes": "Technical build verified with pdfLaTeX and BibTeX; 296 pages. Working manuscript, not a completed mathematical review or public release.",
+      "sha256": "b3e39495b1871e500db15d82eb2f1cff5fae28fc4a581382a08d0421a28d4cec",
+      "checksumStatus": "computed from local file"
+    },
+    {
+      "book": "Ring Theory Bible",
+      "slug": "ring-theory",
+      "version": "clean-2026-12-07",
+      "date": "2026-12-07",
+      "pdf": "assets/pdfs/ring-theory-clean-2026-12-07.pdf",
+      "source": null,
+      "doi": null,
+      "license": null,
+      "notes": "Technical working release verified with pdfLaTeX and BibTeX; all 42 numbered chapters retained. 1980 pages. No undefined citations or references. Layout warnings remain; not a full mathematical or editorial review. working manuscript.",
+      "sha256": "366e97887a70772cdfef4d39da14decf6a2b17819e0c23f35b090a512c68c088",
+      "checksumStatus": "computed from local file"
+    },
+    {
+      "book": "Field Theory Bible",
+      "slug": "field-theory",
+      "version": "clean-2026-12-07",
+      "date": "2026-12-07",
+      "pdf": "assets/pdfs/field-theory-clean-2026-12-07.pdf",
+      "source": null,
+      "doi": null,
+      "license": null,
+      "notes": "Technical working release verified with pdfLaTeX and Biber. All seven supplied chapters included; chapters 8–16 remain planned. Original partial snapshot retained. No full mathematical review or public release approval.",
+      "sha256": "aba6ac493cedff510f458cea1ab49f1e52cf9cd1c4baf42fc6e85b54222e29ce",
+      "checksumStatus": "computed from local file"
+    },
+    {
+      "book": "EC Bible",
+      "slug": "elliptic-curves",
+      "version": "clean-2026-12-07",
+      "date": "2026-12-07",
+      "pdf": "assets/pdfs/elliptic-curves-clean-2026-12-07.pdf",
+      "source": null,
+      "doi": null,
+      "license": null,
+      "notes": "298 pages. Clean pdfLaTeX + Biber + MakeIndex; all 15 chapters and three appendices retained. Technical snapshot of the existing rewrite, not a new numbered editorial edition. No mathematical content changed. Full mathematical review pending.",
+      "sha256": "a80ef273a5ab080adc1bfd01c199b325c0cc714f7723f2f4f0cb6c63194a508e",
+      "checksumStatus": "computed from local file"
+    }
+  ]
+}
