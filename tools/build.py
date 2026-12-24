@@ -27,6 +27,11 @@ C = ROOT / "content"
 DRAFTS = "--drafts" in sys.argv
 
 SITE = json.loads((C / "site.json").read_text(encoding="utf-8"))
+# A short fingerprint of each asset goes into its link (style.css?v=...), so a browser that kept an
+# old copy downloads the new one as soon as the file changes, instead of mixing new pages with old styles.
+import hashlib as _hashlib
+_A = Path(__file__).resolve().parent.parent / "assets"
+VER = {n: _hashlib.sha256((_A / n).read_bytes()).hexdigest()[:10] for n in ("style.css", "site.js")}
 BOOKDATA = json.loads((C / "books.json").read_text(encoding="utf-8"))
 BOOKS = BOOKDATA["books"]
 SUBJECTS = BOOKDATA["subjects"]
@@ -229,7 +234,7 @@ def page(path, title, body, room="home", nav=None, desc=None, head="", scripts="
 <meta name="theme-color" content="#f4eddf">
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{p}assets/fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{p}assets/style.css">
+<link rel="stylesheet" href="{p}assets/style.css?v={VER['style.css']}">
 <link rel="alternate" type="application/atom+xml" title="The Journal" href="{p}journal/feed.xml">
 {head}</head>
 <body data-room="{room}">
@@ -250,7 +255,7 @@ def page(path, title, body, room="home", nav=None, desc=None, head="", scripts="
 </div>
 <div class="footer-base"><span>© {dt.date.today().year} {e(SITE['author_full'])}</span><span>v{e(SITE['version'])} · <a href="{p}editions.json">Edition manifest</a></span></div>
 </div></footer>
-<script src="{p}assets/site.js" defer></script>
+<script src="{p}assets/site.js?v={VER['site.js']}" defer></script>
 {scripts}</body>
 </html>
 """

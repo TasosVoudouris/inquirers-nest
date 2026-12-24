@@ -60,3 +60,12 @@ Without `content/cryptocave.json` the Nest still builds, just without these sect
 
 The build stops with a message if an entry points to a book, entry or CryptoCave address that does not exist.
 The page is `lexicon/`; every word is also in Search.
+
+## The two series (v1.4)
+
+Every book now carries its series cover: *The Algebra Tour* (English) or *Περιπλανήσεις* (Greek).
+The covers in `assets/covers/` are rendered from the books' own LaTeX style (`series/covers.py` in the Mathematical-Bibles repository), so the Nest and the PDFs always show the same cover.
+`series` and `volume` in `content/books.json` follow that repository's `series/books.py`.
+
+The editions of 24 December 2026 (`series-2026-12-24`) are the first in the series style, one for each of the twelve books with a source.
+Their contents lists come from each book's table of contents. Image-heavy PDFs are recompressed for the web.

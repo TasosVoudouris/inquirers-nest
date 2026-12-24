@@ -14,8 +14,8 @@
    "gloss": null,
    "lang": "en",
    "subject": "Mathematics",
-   "series": null,
-   "volume": null,
+   "series": "The Algebra Tour",
+   "volume": "IV",
    "authors": [
     "Anastasios Voudouris"
    ],
@@ -29,7 +29,7 @@
     "foundations",
     "algebra"
    ],
-   "cover": null,
+   "cover": "assets/covers/number-theory.png",
    "emblem": "spiral",
    "status": "in-preparation"
   },
@@ -41,7 +41,7 @@
    "gloss": null,
    "lang": "en",
    "subject": "Mathematics",
-   "series": null,
+   "series": "The Algebra Tour",
    "volume": null,
    "authors": [
     "Anastasios Voudouris"
@@ -56,7 +56,7 @@
     "foundations",
     "algebra"
    ],
-   "cover": null,
+   "cover": "assets/covers/linear-algebra.png",
    "emblem": "grid",
    "status": "in-preparation"
   },
@@ -68,7 +68,7 @@
    "gloss": null,
    "lang": "en",
    "subject": "Mathematics",
-   "series": "A Tour in Algebra",
+   "series": "The Algebra Tour",
    "volume": "I",
    "authors": [
     "Anastasios Voudouris"
@@ -77,21 +77,21 @@
    "desc_el": null,
    "scope": null,
    "chapters": [
-    "Relations and functions",
-    "Groups and symmetry",
+    "Relations \\& Functions",
+    "Groups and Symmetry",
     "Operations",
-    "Semigroups and monoids",
+    "Semigroups and Monoids",
     "Subgroups",
-    "Cosets and Lagrange’s theorem",
-    "Homomorphisms, normal subgroups and quotients",
-    "Commutative groups",
-    "Direct products",
-    "Permutation groups",
-    "Group actions",
-    "Important families of groups",
-    "Free groups and presentations",
-    "Automorphisms and semidirect products",
-    "Sylow theory"
+    "Cosets and Lagrange's Theorem",
+    "Homomorphisms, Normal Subgroups, and Quotients",
+    "Commutative Groups",
+    "Direct Products",
+    "Permutation Groups",
+    "Group Actions",
+    "Important Families of Groups",
+    "Free Groups and Presentations",
+    "Automorphisms and Semidirect Products",
+    "Sylow Theory"
    ],
    "chapters_style": "chapters",
    "chapters_label": null,
@@ -111,7 +111,7 @@
    "gloss": null,
    "lang": "en",
    "subject": "Mathematics",
-   "series": "A Tour in Algebra",
+   "series": "The Algebra Tour",
    "volume": "II",
    "authors": [
     "Anastasios Voudouris"
@@ -120,16 +120,16 @@
    "desc_el": null,
    "scope": null,
    "chapters": [
-    "Foundations of ring theory",
-    "Domains, polynomials and fields",
-    "Commutative ring structure",
-    "Factorization and arithmetic rings",
-    "Modules and linear algebra over rings",
-    "Computational and geometric directions",
-    "Advanced commutative algebra",
-    "Applications and bridges"
+    "Foundations of Ring Theory",
+    "Domains, Polynomials, and Fields",
+    "Commutative Ring Structure",
+    "Factorization and Arithmetic Rings",
+    "Modules and Linear Algebra over Rings",
+    "Computational and Geometric Directions",
+    "Advanced Commutative Algebra",
+    "Applications and Bridges"
    ],
-   "chapters_style": "chapters",
+   "chapters_style": "parts",
    "chapters_label": null,
    "atlas": [
     "foundations",
@@ -147,7 +147,7 @@
    "gloss": null,
    "lang": "en",
    "subject": "Mathematics",
-   "series": "A Tour in Algebra",
+   "series": "The Algebra Tour",
    "volume": "III",
    "authors": [
     "Anastasios Voudouris"
@@ -160,9 +160,18 @@
     "Polynomials over Fields: The Machinery for Creating New Worlds",
     "Extensions as Vector Spaces: Measuring the Size of a Field",
     "Adjoining Elements and Minimal Polynomials: One Element, One Equation",
-    "Algebraic Extensions and Field Composita: From Local Equations to Global Fields",
-    "Splitting Fields, Algebraic Closure, Separability, and Normality: Preparing the Stage for Galois Theory",
-    "Finite Fields: Existence, Uniqueness, and Explicit Construction"
+    "Algebraic Extensions and Composita",
+    "Splitting Fields, Closure, Separability, and Normality",
+    "Finite Fields: Existence, Uniqueness, and Explicit Construction",
+    "Frobenius, Subfields, and Arithmetic of Finite Extensions",
+    "Field Automorphisms and Fixed Fields",
+    "The Fundamental Theorem of Galois Theory",
+    "Cyclotomic and Multiquadratic Extensions",
+    "Cubics, Quartics, Discriminants, and Resolvents",
+    "Solvability by Radicals",
+    "Classical Geometric Constructions",
+    "Trace, Norm, and Number Fields",
+    "Computational and Cryptographic Applications"
    ],
    "chapters_style": "chapters",
    "chapters_label": null,
@@ -182,7 +191,7 @@
    "gloss": null,
    "lang": "en",
    "subject": "Mathematics",
-   "series": "A Tour in Algebra",
+   "series": "The Algebra Tour",
    "volume": "V",
    "authors": [
     "Anastasios Voudouris"
@@ -226,8 +235,8 @@
    "gloss": "The Geometry of the World",
    "lang": "el",
    "subject": "Mathematics",
-   "series": null,
-   "volume": null,
+   "series": "Περιπλανήσεις",
+   "volume": "Δʹ",
    "authors": [
     "Σταύρος Βουδούρης",
     "Αναστάσιος Βουδούρης"
@@ -241,7 +250,7 @@
    "atlas": [
     "algebra"
    ],
-   "cover": null,
+   "cover": "assets/covers/geometries.png",
    "emblem": "disc",
    "status": "in-preparation"
   },
@@ -253,8 +262,8 @@
    "gloss": null,
    "lang": "en",
    "subject": "Cryptography",
-   "series": "Pragmatic Cryptography",
-   "volume": null,
+   "series": "The Algebra Tour",
+   "volume": "IX",
    "authors": [
     "Anastasios Voudouris"
    ],
@@ -262,19 +271,24 @@
    "desc_el": null,
    "scope": null,
    "chapters": [
-    "Authenticated encryption",
-    "Generic compositions",
-    "AEAD and nonce discipline",
-    "AES-GCM and CCM"
+    "Foundations",
+    "Symmetric Cryptography",
+    "Authenticated Structures and Hash-Based Cryptography",
+    "Modern Key Establishment and Post-Quantum KEMs",
+    "Classical Public-Key Encryption and Verifiable Privacy",
+    "Elliptic-Curve Cryptography",
+    "Digital Signatures and Public-Key Infrastructure",
+    "Cryptographic Protocols and Advanced Constructions",
+    "Engineering, Lifecycle, and Applied Systems"
    ],
-   "chapters_style": "chapters",
-   "chapters_label": "First part in preparation",
+   "chapters_style": "parts",
+   "chapters_label": null,
    "atlas": [
     "foundations",
     "cryptography",
     "proofs"
    ],
-   "cover": null,
+   "cover": "assets/covers/cryptobible.png",
    "emblem": "key",
    "status": "in-preparation"
   },
@@ -286,8 +300,8 @@
    "gloss": null,
    "lang": "en",
    "subject": "Cryptography",
-   "series": "Pragmatic Cryptography",
-   "volume": null,
+   "series": "The Algebra Tour",
+   "volume": "VI",
    "authors": [
     "Anastasios Voudouris"
    ],
@@ -295,16 +309,21 @@
    "desc_el": null,
    "scope": null,
    "chapters": [
-    "Lattice foundations and reduction",
-    "Computational lattice problems",
-    "Early lattice cryptosystems",
-    "Advanced lattice cryptography",
-    "Security evaluation",
-    "Quantum algorithms and hidden subgroups",
-    "Elliptic curves and lattices",
-    "Basis reduction",
-    "Lattice cryptanalysis",
-    "Applications and standardized lattice cryptography"
+    "Basis Reduction in R^2",
+    "Minkowski Reduction",
+    "Ideals and Quotient Polynomial Rings",
+    "LEo ducas powerpoint",
+    "Nigel Smart slides",
+    "Peikert Slides",
+    "Computational Lattice Problems",
+    "Early Lattice Cryptosystems",
+    "Advanced Lattice Cryptography",
+    "Evaluating Lattice Security",
+    "Quantum Algorithms and the Hidden Subgroup Problem",
+    "Elliptic Curves and Lattices",
+    "Basis Reduction",
+    "Lattice Cryptanalysis",
+    "Applications and Standardized Lattice Cryptography"
    ],
    "chapters_style": "chapters",
    "chapters_label": null,
@@ -313,7 +332,7 @@
     "algebra",
     "cryptography"
    ],
-   "cover": null,
+   "cover": "assets/covers/lattices.png",
    "emblem": "lattice",
    "status": "in-preparation"
   },
@@ -325,7 +344,7 @@
    "gloss": null,
    "lang": "en",
    "subject": "Cryptography",
-   "series": "A Tour in Algebra",
+   "series": "The Algebra Tour",
    "volume": "VII",
    "authors": [
     "Anastasios Voudouris"
@@ -334,13 +353,30 @@
    "desc_el": null,
    "scope": null,
    "chapters": [
-    "Proof systems and efficient verification",
-    "Relations and witnesses",
-    "Arithmetic circuits and arithmetization",
-    "Commitments and low-degree testing",
-    "Sum-check and interactive oracle proofs",
-    "SNARKs, STARKs and folding",
-    "Recursion, lookups and zkVMs"
+    "Proof Systems and Efficient Verification",
+    "Zero Knowledge and Proofs of Knowledge",
+    "Sigma Protocols: The Smallest Useful ZK Machine",
+    "Fiat–Shamir: From Interaction to Non-Interaction",
+    "Arithmetic Circuits and R1CS",
+    "The Polynomial Toolkit",
+    "From R1CS to QAPs and Groth16",
+    "AIR and Execution Traces",
+    "PLONKish Arithmetization",
+    "Polynomial Commitments",
+    "Sum-Check and Multilinear Extensions",
+    "IOPs, Polynomial IOPs, and Cryptographic Compilers",
+    "PLONK from End to End",
+    "Transparent SNARK Architectures",
+    "STARKs and FRI",
+    "A STARK Worked End to End",
+    "Recursive Proofs and Folding Schemes",
+    "Lookups, zkVMs, and Machine Proofs",
+    "Modern Field Engineering",
+    "Security Models and Implementation Discipline",
+    "Applications: Privacy, Scaling, and Verifiable Computation",
+    "Post-Quantum Zero Knowledge",
+    "A Reproducible Algebraic Laboratory",
+    "Research Programme: Representation, Cost and Security"
    ],
    "chapters_style": "chapters",
    "chapters_label": null,
@@ -349,7 +385,7 @@
     "algebra",
     "proofs"
    ],
-   "cover": null,
+   "cover": "assets/covers/zkp-bible.png",
    "emblem": "cave",
    "status": "in-preparation"
   },
@@ -361,8 +397,8 @@
    "gloss": null,
    "lang": "en",
    "subject": "Cryptography",
-   "series": "Pragmatic Cryptography",
-   "volume": null,
+   "series": "The Algebra Tour",
+   "volume": "VIII",
    "authors": [
     "Anastasios Voudouris"
    ],
@@ -370,10 +406,22 @@
    "desc_el": null,
    "scope": null,
    "chapters": [
-    "Foundations and Security Models",
-    "Core MPC Constructions",
-    "Robustness, Composition, and Modern MPC",
-    "Engineering and Applications"
+    "Why Secure Multiparty Computation?",
+    "MPC as a Cryptographic Abstraction",
+    "Security Models and the Real–Ideal Paradigm",
+    "Secret Sharing as an MPC Substrate",
+    "Garbled Circuits and Oblivious Transfer",
+    "Secret-Sharing-Based MPC",
+    "Classical Protocol Families: GMW, BGW, CCD, and BMR",
+    "Preprocessing, Authentication, and the SPDZ Line",
+    "From Passive to Malicious Security",
+    "Composition and Universally Composable MPC",
+    "Asynchrony and Byzantine Fault Tolerance",
+    "The Modern MPC Landscape",
+    "Implementation Engineering",
+    "Specialized MPC Primitives",
+    "Applications and Design Patterns",
+    "What MPC Buys Us—and What It Does Not"
    ],
    "chapters_style": "chapters",
    "chapters_label": null,
@@ -381,7 +429,7 @@
     "cryptography",
     "proofs"
    ],
-   "cover": null,
+   "cover": "assets/covers/multiparty-magic.png",
    "emblem": "venn",
    "status": "in-preparation"
   },
@@ -393,7 +441,7 @@
    "gloss": null,
    "lang": "en",
    "subject": "Cryptography",
-   "series": null,
+   "series": "The Algebra Tour",
    "volume": null,
    "authors": [
     "Anastasios Voudouris"
@@ -408,7 +456,7 @@
     "cryptography",
     "proofs"
    ],
-   "cover": null,
+   "cover": "assets/covers/pqc-thesis.png",
    "emblem": "tree",
    "status": "in-preparation"
   },
@@ -420,8 +468,8 @@
    "gloss": null,
    "lang": "en",
    "subject": "Physics",
-   "series": null,
-   "volume": null,
+   "series": "The Algebra Tour",
+   "volume": "X",
    "authors": [
     "Anastasios Voudouris"
    ],
@@ -429,20 +477,20 @@
    "desc_el": null,
    "scope": null,
    "chapters": [
-    "Quantum states and operations",
-    "Quantum algorithms",
-    "Physical realization",
-    "Fault tolerance and error correction",
-    "Quantum communication and cryptography",
-    "Post-quantum migration"
+    "The Quantum Language",
+    "Quantum Computation",
+    "From Physical Qubits to Fault Tolerance",
+    "Quantum Communication and Cryptography",
+    "Cryptographic Consequences and the Frontier",
+    "Appendices"
    ],
-   "chapters_style": "chapters",
+   "chapters_style": "parts",
    "chapters_label": null,
    "atlas": [
     "foundations",
     "cryptography"
    ],
-   "cover": null,
+   "cover": "assets/covers/quantum-theory.png",
    "emblem": "bloch",
    "status": "in-preparation"
   },
@@ -454,8 +502,8 @@
    "gloss": "From the Atom to Infinity",
    "lang": "el",
    "subject": "Physics",
-   "series": null,
-   "volume": null,
+   "series": "Περιπλανήσεις",
+   "volume": "Γʹ",
    "authors": [
     "Αναστάσιος Βουδούρης"
    ],
@@ -466,6 +514,7 @@
     "Από τον Μύθο στον Νόμο",
     "Το Κλασικό Σύμπαν",
     "Η Κβαντική Επανάσταση",
+    "Η Γραμματική του Κβαντικού Κόσμου",
     "Η Γραμματική του Κβαντικού Κόσμου",
     "Πεδία, Σωματίδια και οι Δυνάμεις της Φύσης",
     "Χώρος, Χρόνος και Βαρύτητα",
@@ -483,7 +532,7 @@
     "knowledge",
     "inquiry"
    ],
-   "cover": null,
+   "cover": "assets/covers/atom-to-infinity.png",
    "emblem": "atom",
    "status": "in-preparation"
   },
@@ -495,8 +544,8 @@
    "gloss": "Perplexity",
    "lang": "el",
    "subject": "Philosophy",
-   "series": null,
-   "volume": null,
+   "series": "Περιπλανήσεις",
+   "volume": "Βʹ",
    "authors": [
     "Αναστάσιος Βουδούρης"
    ],
@@ -507,9 +556,24 @@
     "Η απορία πριν από την απάντηση",
     "Από τον μύθο στον λόγο",
     "Τι μπορούμε να γνωρίσουμε;",
-    "Ιστορία των ιδεών",
-    "Συνείδηση, επιστήμη και κοινωνία",
-    "Νόημα και η τέχνη του να ζει κανείς"
+    "Τι είναι πραγματικό;",
+    "Πώς πρέπει να ζούμε;",
+    "Ελευθερία, μοίρα και ευθύνη",
+    "Πριν και πέρα από την Ελλάδα",
+    "Οι πρώτοι Έλληνες που ρώτησαν για τη φύση",
+    "Η Αθήνα και η ανακάλυψη του ανθρώπου",
+    "Φιλοσοφία ως τέχνη ζωής",
+    "Πίστη και λόγος",
+    "Αναγέννηση και η νέα εικόνα του κόσμου",
+    "Νους ή εμπειρία;",
+    "Ο Διαφωτισμός και η μεγάλη σύνθεση του Καντ",
+    "Ιστορία, βούληση, κοινωνία, ύπαρξη",
+    "Ο εικοστός αιώνας και η διάσπαση των δρόμων",
+    "Νους και συνείδηση",
+    "Αλήθεια, επιστήμη και τα όρια του λόγου",
+    "Κοινωνία, ελευθερία και δικαιοσύνη",
+    "Θεός, θάνατος και νόημα",
+    "Να ζεις φιλοσοφικά"
    ],
    "chapters_style": "chapters",
    "chapters_label": null,
@@ -517,7 +581,7 @@
     "knowledge",
     "inquiry"
    ],
-   "cover": null,
+   "cover": "assets/covers/aporia.png",
    "emblem": "fork",
    "status": "in-preparation"
   },
@@ -529,22 +593,34 @@
    "gloss": "The Allure of the Unknown",
    "lang": "el",
    "subject": "Philosophy",
-   "series": null,
-   "volume": null,
+   "series": "Περιπλανήσεις",
+   "volume": "Αʹ",
    "authors": [
     "Αναστάσιος Βουδούρης"
    ],
    "desc": null,
    "desc_el": null,
    "scope": null,
-   "chapters": [],
+   "chapters": [
+    "Όταν ο κόσμος μιλούσε με μύθους",
+    "Οι πρώτοι ανήσυχοι",
+    "Μια παράξενη παρέα στην Αθήνα",
+    "Η δύσκολη τέχνη του να ζεις",
+    "Ο Θεός και οι περιπέτειες του λόγου",
+    "Ο άνθρωπος επιστρέφει στο κέντρο",
+    "Ο κόσμος ως όνειρο και ως μηχανή",
+    "Τόλμησε να γνωρίζεις",
+    "Η εξέγερση της ψυχής",
+    "Ο αιώνας που αμφισβήτησε τα πάντα",
+    "Μπορεί μια μηχανή να απορεί;"
+   ],
    "chapters_style": "chapters",
    "chapters_label": null,
    "atlas": [
     "knowledge",
     "inquiry"
    ],
-   "cover": null,
+   "cover": "assets/covers/unknown.png",
    "emblem": "door",
    "status": "in-preparation"
   }
