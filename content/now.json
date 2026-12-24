@@ -1,0 +1,15 @@
+{
+ "_comment": "What is on the desk right now. Update the date whenever you change it. Empty lists are hidden on the page.",
+ "updated": "2026-12-09",
+ "writing": [
+  {"title": "Certificates and TLS, End to End", "text": "A new CryptoCave book: certificates, from the CSR to the CA, the client-server handshake, and post-quantum TLS in full detail.", "url": "https://tasosvoudouris.github.io/"},
+  {"title": "Γεωμετρία του Κόσμου", "text": "Rewriting the geometries book part by part, towards the Banach–Tarski paradox.", "url": "library/geometries/"},
+  {"title": "Field Theory, chapters 8 to 16", "text": "The road from splitting fields to Galois theory.", "url": "library/field-theory/"}
+ ],
+ "research": [
+  {"title": "Short papers on lattices and proof soundness", "text": "Narrowing the research to a few short, focused papers."},
+  {"title": "QCERT", "text": "Camera-ready version of the ACM SAC 2027 paper, and the first Merkle Tree Certificate code in Rust."}
+ ],
+ "reading": [],
+ "questions": []
+}

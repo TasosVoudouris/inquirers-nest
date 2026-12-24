@@ -1,0 +1,45 @@
+{
+ "title": "The Inquirer's Nest",
+ "tagline": "A living library",
+ "author": "Tasos Voudouris",
+ "author_full": "Anastasios Voudouris",
+ "author_el": "Αναστάσιος Βουδούρης",
+ "motto": "Semper inquirere",
+ "base_url": "https://tasosvoudouris.github.io/inquirers-nest/",
+ "version": "1.3",
+ "roles": [
+  "Cryptographer",
+  "Writer",
+  "Inquirer"
+ ],
+ "intro": "I am a cryptography researcher. I work on post-quantum public-key infrastructure, lattices and secret sharing, and I write long books on the mathematics underneath. This is where all of it lives, along with the questions that do not fit in a paper.",
+ "bio": [
+  "My work sits where cryptography, mathematics and philosophy meet. In research I focus on post-quantum public-key infrastructure and TLS, lattice cryptanalysis, secret sharing and the soundness of zero-knowledge proofs. I am the technical coordinator of QCERT, a research project on quantum-ready certificates and a privacy-preserving Web PKI, and I teach the cryptography laboratory at the University of Piraeus.",
+  "Alongside research I write books. Some are long technical tours, written so that a student can climb from the first definition to the current state of the art. Others are in Greek and ask older questions: what we can know, what is real, and why the unknown keeps pulling us forward.",
+  "The Nest keeps the books as they grow, the papers as they are published, and a journal for the thoughts in between."
+ ],
+ "links": [
+  {
+   "label": "CryptoCave",
+   "url": "https://tasosvoudouris.github.io/"
+  },
+  {
+   "label": "GitHub",
+   "url": "https://github.com/TasosVoudouris"
+  }
+ ],
+ "fields": [
+  {
+   "title": "Cryptography & security",
+   "text": "Post-quantum PKI and TLS, Merkle Tree Certificates, secret sharing, threshold cryptography and the formal verification of protocols."
+  },
+  {
+   "title": "Mathematics",
+   "text": "Algebra, number theory, lattices and elliptic curves: the structures that cryptographic hardness is built on."
+  },
+  {
+   "title": "Philosophy of inquiry",
+   "text": "Knowledge, understanding and doubt. What it means to really understand a proof, and why a good question outlives its answer."
+  }
+ ]
+}

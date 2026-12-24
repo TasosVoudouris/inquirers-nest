@@ -1,0 +1,133 @@
+{
+ "_comment": "Papers with \"show\": false are kept here but not published on the site. Switch to true when you want a paper to appear. Status values: published, accepted, under-review, in-revision, in-preparation.",
+ "papers": [
+  {
+   "title": "QCERT: An Evidence-Centric Architecture for Quantum-Ready PKI",
+   "authors": "A. Voudouris et al.",
+   "venue": "ACM SAC 2027",
+   "year": 2027,
+   "status": "accepted",
+   "topics": [
+    "Post-quantum PKI",
+    "Certificates"
+   ],
+   "links": [],
+   "show": true
+  },
+  {
+   "title": "Beyond Secret Sharing: A Survey of Verifiable Secret Sharing, PVSS, DKG and Threshold Cryptography",
+   "authors": "A. Voudouris",
+   "venue": "",
+   "year": 2026,
+   "status": "in-revision",
+   "topics": [
+    "Secret sharing",
+    "Threshold cryptography"
+   ],
+   "links": [],
+   "show": false
+  },
+  {
+   "title": "Formal verification of the DASH protocol in Tamarin",
+   "authors": "A. Voudouris et al.",
+   "venue": "",
+   "year": 2026,
+   "status": "under-review",
+   "topics": [
+    "Formal verification"
+   ],
+   "links": [],
+   "show": false
+  },
+  {
+   "title": "Exact Reconstruction Norms for Shamir Secret Sharing over Cyclotomic Rings",
+   "authors": "A. Voudouris",
+   "venue": "",
+   "year": 2026,
+   "status": "in-preparation",
+   "topics": [
+    "Secret sharing",
+    "Lattices"
+   ],
+   "links": [],
+   "show": false
+  },
+  {
+   "title": "Wraparound at the Interface: Five Premises for Sound Modular and Lattice Relations in Foreign Proof Fields",
+   "authors": "A. Voudouris",
+   "venue": "",
+   "year": 2026,
+   "status": "in-preparation",
+   "topics": [
+    "Zero knowledge",
+    "Lattices"
+   ],
+   "links": [],
+   "show": false
+  },
+  {
+   "title": "Beyond the Determinant Bound: A Calibrated Model of When Coppersmith's Method Finds the Root",
+   "authors": "A. Voudouris",
+   "venue": "",
+   "year": 2026,
+   "status": "in-preparation",
+   "topics": [
+    "Lattice cryptanalysis"
+   ],
+   "links": [],
+   "show": false
+  }
+ ],
+ "themes": [
+  {
+   "title": "Post-quantum PKI and TLS",
+   "text": "Certificates, Merkle Tree Certificates, transparency and the migration of the Web PKI to post-quantum signatures."
+  },
+  {
+   "title": "Lattices and cryptanalysis",
+   "text": "Coppersmith's method, lattice reduction and the gap between asymptotic bounds and what happens at real sizes."
+  },
+  {
+   "title": "Secret sharing and threshold cryptography",
+   "text": "Verifiable and publicly verifiable secret sharing, distributed key generation, and reconstruction over cyclotomic rings."
+  },
+  {
+   "title": "Proof systems and soundness",
+   "text": "What breaks when modular and lattice relations are proved inside a foreign proof field, and how to state it correctly."
+  },
+  {
+   "title": "Formal verification",
+   "text": "Symbolic models of protocols in Tamarin, and the distance between a verified model and a deployed system."
+  }
+ ],
+ "projects": [
+  {
+   "kicker": "Companion site",
+   "title": "CryptoCave",
+   "text": "The technical room of the Nest: eleven books of cryptography, from the first modular sum to post-quantum certificates, with hand-drawn figures and code you can run. Home of the Root of Trust series.",
+   "links": [
+    {
+     "label": "Visit CryptoCave",
+     "url": "https://tasosvoudouris.github.io/"
+    },
+    {
+     "label": "Source",
+     "url": "https://github.com/TasosVoudouris/TasosVoudouris.github.io"
+    }
+   ],
+   "dark": true
+  },
+  {
+   "kicker": "Research project",
+   "title": "QCERT",
+   "text": "Quantum-ready certificates: post-quantum transport, Merkle Tree Certificates and a privacy-preserving Web PKI. I serve as technical coordinator.",
+   "links": []
+  },
+  {
+   "kicker": "Teaching",
+   "title": "Cryptography laboratory",
+   "text": "Hands-on labs at the University of Piraeus: classical ciphers, stream ciphers, block ciphers, hash functions and MACs.",
+   "links": []
+  }
+ ]
+}

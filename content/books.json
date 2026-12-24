@@ -1,0 +1,552 @@
+{
+ "subjects": {
+  "Mathematics": "#73543d",
+  "Cryptography": "#294438",
+  "Physics": "#3b4b55",
+  "Philosophy": "#536044"
+ },
+ "books": [
+  {
+   "slug": "number-theory",
+   "no": 1,
+   "title": "Number Theory Bible",
+   "subtitle": "Divisibility, congruences and the arithmetic behind cryptography",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Mathematics",
+   "series": null,
+   "volume": null,
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": null,
+   "desc_el": null,
+   "scope": null,
+   "chapters": [],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "algebra"
+   ],
+   "cover": null,
+   "emblem": "spiral",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "linear-algebra",
+   "no": 2,
+   "title": "Linear Algebra Bible",
+   "subtitle": "Vector spaces, linear maps and the geometry of matrices",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Mathematics",
+   "series": null,
+   "volume": null,
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": null,
+   "desc_el": null,
+   "scope": null,
+   "chapters": [],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "algebra"
+   ],
+   "cover": null,
+   "emblem": "grid",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "group-theory",
+   "no": 3,
+   "title": "Group Theory Bible",
+   "subtitle": "Structures, Symmetries, Actions and Classification",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Mathematics",
+   "series": "A Tour in Algebra",
+   "volume": "I",
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": "Group theory told as one connected mathematical story rather than a collection of isolated definitions and theorems: proofs, examples, structural viewpoints, exercises and computational remarks.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [
+    "Relations and functions",
+    "Groups and symmetry",
+    "Operations",
+    "Semigroups and monoids",
+    "Subgroups",
+    "Cosets and Lagrange’s theorem",
+    "Homomorphisms, normal subgroups and quotients",
+    "Commutative groups",
+    "Direct products",
+    "Permutation groups",
+    "Group actions",
+    "Important families of groups",
+    "Free groups and presentations",
+    "Automorphisms and semidirect products",
+    "Sylow theory"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "algebra"
+   ],
+   "cover": "assets/covers/group-theory.png",
+   "emblem": null,
+   "status": "in-preparation"
+  },
+  {
+   "slug": "ring-theory",
+   "no": 4,
+   "title": "Ring Theory Bible",
+   "subtitle": "Ideals, Factorization, Fields, Modules and Computation",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Mathematics",
+   "series": "A Tour in Algebra",
+   "volume": "II",
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": "A connected development of ring theory, from foundational arithmetic through ideals, factorization, finite fields and modules, to computational methods and advanced commutative algebra.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [
+    "Foundations of ring theory",
+    "Domains, polynomials and fields",
+    "Commutative ring structure",
+    "Factorization and arithmetic rings",
+    "Modules and linear algebra over rings",
+    "Computational and geometric directions",
+    "Advanced commutative algebra",
+    "Applications and bridges"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "algebra"
+   ],
+   "cover": "assets/covers/ring-theory.png",
+   "emblem": null,
+   "status": "in-preparation"
+  },
+  {
+   "slug": "field-theory",
+   "no": 5,
+   "title": "Field Theory Bible",
+   "subtitle": "From Arithmetic to Extensions, Finite Fields and Galois Symmetry",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Mathematics",
+   "series": "A Tour in Algebra",
+   "volume": "III",
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": "How division, extensions and symmetry shape algebraic structures. Seven chapters are available, from field arithmetic to finite fields; the chapters leading to Galois theory are in preparation.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [
+    "Why Fields? Arithmetic Without Obstruction",
+    "Polynomials over Fields: The Machinery for Creating New Worlds",
+    "Extensions as Vector Spaces: Measuring the Size of a Field",
+    "Adjoining Elements and Minimal Polynomials: One Element, One Equation",
+    "Algebraic Extensions and Field Composita: From Local Equations to Global Fields",
+    "Splitting Fields, Algebraic Closure, Separability, and Normality: Preparing the Stage for Galois Theory",
+    "Finite Fields: Existence, Uniqueness, and Explicit Construction"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "algebra"
+   ],
+   "cover": "assets/covers/field-theory.png",
+   "emblem": null,
+   "status": "in-preparation"
+  },
+  {
+   "slug": "elliptic-curves",
+   "no": 6,
+   "title": "Elliptic Curves",
+   "subtitle": "From Cubic Geometry to Cryptographic Groups",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Mathematics",
+   "series": "A Tour in Algebra",
+   "volume": "V",
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": "A connected account of elliptic curves, from cubic geometry and the group law to arithmetic, algorithms, isogenies, pairings and cryptographic constructions.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [
+    "Why Elliptic Curves?",
+    "Plane Curves, Projective Space, and Smoothness",
+    "Elliptic Curves and Weierstrass Models",
+    "The Group Law",
+    "Morphisms, Isomorphisms, Twists, and Torsion",
+    "Endomorphisms, Frobenius, and the Shape of a Curve",
+    "Elliptic Curves over Finite Fields",
+    "Rational Points and Arithmetic over Number Fields",
+    "Elliptic Curves over the Complex Numbers",
+    "Scalar Multiplication and Coordinate Systems",
+    "Isogenies and Isogeny Graphs",
+    "Pairings on Elliptic Curves",
+    "The Elliptic-Curve Discrete Logarithm Problem",
+    "Elliptic Curves in Classical Public-Key Cryptography",
+    "Elliptic Curves in the Modern Cryptographic Landscape"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "algebra",
+    "cryptography"
+   ],
+   "cover": "assets/covers/elliptic-curves.png",
+   "emblem": null,
+   "status": "in-preparation"
+  },
+  {
+   "slug": "geometries",
+   "no": 7,
+   "title": "Γεωμετρία του Κόσμου",
+   "subtitle": "Από τις γεωμετρίες στο παράδοξο Banach–Tarski",
+   "gloss": "The Geometry of the World",
+   "lang": "el",
+   "subject": "Mathematics",
+   "series": null,
+   "volume": null,
+   "authors": [
+    "Σταύρος Βουδούρης",
+    "Αναστάσιος Βουδούρης"
+   ],
+   "desc": "A book that brings the geometries together, Euclidean, non-Euclidean and the geometry of the universe, with long parts on set theory and the real numbers, and ends at the Banach–Tarski paradox. Written in Greek, father and son.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "algebra"
+   ],
+   "cover": null,
+   "emblem": "disc",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "cryptobible",
+   "no": 8,
+   "title": "CryptoBible",
+   "subtitle": "Foundations, Constructions, Protocols and Modern Systems",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Cryptography",
+   "series": "Pragmatic Cryptography",
+   "volume": null,
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": "An evolving reference that connects cryptographic constructions, formal security and the ways real systems fail. The manuscript spans symmetric and public-key cryptography, protocols and engineering; the first part in preparation is on authenticated encryption.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [
+    "Authenticated encryption",
+    "Generic compositions",
+    "AEAD and nonce discipline",
+    "AES-GCM and CCM"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": "First part in preparation",
+   "atlas": [
+    "foundations",
+    "cryptography",
+    "proofs"
+   ],
+   "cover": null,
+   "emblem": "key",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "lattices",
+   "no": 9,
+   "title": "Lattices Bible",
+   "subtitle": "From Geometry of Numbers to Standardized Lattice Cryptography",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Cryptography",
+   "series": "Pragmatic Cryptography",
+   "volume": null,
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": "Lattice foundations and reduction algorithms, the hard computational problems they define, and the cryptosystems built on them, through to cryptanalysis and the standardized lattice schemes.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [
+    "Lattice foundations and reduction",
+    "Computational lattice problems",
+    "Early lattice cryptosystems",
+    "Advanced lattice cryptography",
+    "Security evaluation",
+    "Quantum algorithms and hidden subgroups",
+    "Elliptic curves and lattices",
+    "Basis reduction",
+    "Lattice cryptanalysis",
+    "Applications and standardized lattice cryptography"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "algebra",
+    "cryptography"
+   ],
+   "cover": null,
+   "emblem": "lattice",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "zkp-bible",
+   "no": 10,
+   "title": "ZKP Bible",
+   "subtitle": "From Relations and Sigma Protocols to SNARKs, STARKs and Folding",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Cryptography",
+   "series": "A Tour in Algebra",
+   "volume": "VII",
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": "A mathematics-first exploration of proof systems and zero knowledge, from relations and algebraic constraints to complete protocols and modern proof architectures.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [
+    "Proof systems and efficient verification",
+    "Relations and witnesses",
+    "Arithmetic circuits and arithmetization",
+    "Commitments and low-degree testing",
+    "Sum-check and interactive oracle proofs",
+    "SNARKs, STARKs and folding",
+    "Recursion, lookups and zkVMs"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "algebra",
+    "proofs"
+   ],
+   "cover": null,
+   "emblem": "cave",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "multiparty-magic",
+   "no": 11,
+   "title": "MultiParty Magic",
+   "subtitle": "A Pragmatic Tour of Secure Multiparty Computation",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Cryptography",
+   "series": "Pragmatic Cryptography",
+   "volume": null,
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": "Security models, the core MPC constructions, malicious security and composition, and what it takes to implement them.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [
+    "Foundations and Security Models",
+    "Core MPC Constructions",
+    "Robustness, Composition, and Modern MPC",
+    "Engineering and Applications"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "cryptography",
+    "proofs"
+   ],
+   "cover": null,
+   "emblem": "venn",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "pqc-thesis",
+   "no": 12,
+   "title": "Post-Quantum Cryptography",
+   "subtitle": "Thesis",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Cryptography",
+   "series": null,
+   "volume": null,
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": null,
+   "desc_el": null,
+   "scope": null,
+   "chapters": [],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "cryptography",
+    "proofs"
+   ],
+   "cover": null,
+   "emblem": "tree",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "quantum-theory",
+   "no": 13,
+   "title": "The Quantum Bible",
+   "subtitle": "Foundations, Computation, Error Correction, Communication and Cryptography",
+   "gloss": null,
+   "lang": "en",
+   "subject": "Physics",
+   "series": null,
+   "volume": null,
+   "authors": [
+    "Anastasios Voudouris"
+   ],
+   "desc": "A mathematical and computational tour of quantum theory: states and operations, algorithms, physical implementations, fault tolerance, communication, and the migration to post-quantum cryptography.",
+   "desc_el": null,
+   "scope": null,
+   "chapters": [
+    "Quantum states and operations",
+    "Quantum algorithms",
+    "Physical realization",
+    "Fault tolerance and error correction",
+    "Quantum communication and cryptography",
+    "Post-quantum migration"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "cryptography"
+   ],
+   "cover": null,
+   "emblem": "bloch",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "atom-to-infinity",
+   "no": 14,
+   "title": "Από το Άτομο στο Άπειρο",
+   "subtitle": "Η Μαθηματική Αρχιτεκτονική της Πραγματικότητας",
+   "gloss": "From the Atom to Infinity",
+   "lang": "el",
+   "subject": "Physics",
+   "series": null,
+   "volume": null,
+   "authors": [
+    "Αναστάσιος Βουδούρης"
+   ],
+   "desc": "A Greek-language exploration of physics, mathematics, information and computation, from ancient atomism to modern science and the limits of knowledge.",
+   "desc_el": null,
+   "scope": "Explore the mathematical architecture of reality across scales, from atoms to cosmology and the boundaries of knowledge.",
+   "chapters": [
+    "Από τον Μύθο στον Νόμο",
+    "Το Κλασικό Σύμπαν",
+    "Η Κβαντική Επανάσταση",
+    "Η Γραμματική του Κβαντικού Κόσμου",
+    "Πεδία, Σωματίδια και οι Δυνάμεις της Φύσης",
+    "Χώρος, Χρόνος και Βαρύτητα",
+    "Από τα Άστρα στο Σύμπαν",
+    "Μαθηματικά, Λογική και Υπολογισμός",
+    "Όταν η Πληροφορία γίνεται Κβαντική",
+    "Ζωή, Νους και Πραγματικότητα",
+    "Το Άπειρο και τα Όρια της Γνώσης",
+    "Στα Σύνορα της Φυσικής και της Μεταφυσικής"
+   ],
+   "chapters_style": "parts",
+   "chapters_label": null,
+   "atlas": [
+    "foundations",
+    "knowledge",
+    "inquiry"
+   ],
+   "cover": null,
+   "emblem": "atom",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "aporia",
+   "no": 15,
+   "title": "Απορία",
+   "subtitle": "Μια περιπλάνηση στη φιλοσοφία και στα μεγάλα ερωτήματα του ανθρώπου",
+   "gloss": "Perplexity",
+   "lang": "el",
+   "subject": "Philosophy",
+   "series": null,
+   "volume": null,
+   "authors": [
+    "Αναστάσιος Βουδούρης"
+   ],
+   "desc": "An introduction to philosophy with no prerequisites: from the questions of everyday life to the history of ideas and the examined life.",
+   "desc_el": "Μια εισαγωγή στη φιλοσοφία χωρίς προαπαιτούμενα, από τα ερωτήματα της καθημερινής ζωής στην ιστορία των ιδεών και την εξεταζόμενη ζωή.",
+   "scope": "Να αναγνωρίζουμε τα μεγάλα φιλοσοφικά ερωτήματα και να εξετάζουμε τις βεβαιότητές μας.",
+   "chapters": [
+    "Η απορία πριν από την απάντηση",
+    "Από τον μύθο στον λόγο",
+    "Τι μπορούμε να γνωρίσουμε;",
+    "Ιστορία των ιδεών",
+    "Συνείδηση, επιστήμη και κοινωνία",
+    "Νόημα και η τέχνη του να ζει κανείς"
+   ],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "knowledge",
+    "inquiry"
+   ],
+   "cover": null,
+   "emblem": "fork",
+   "status": "in-preparation"
+  },
+  {
+   "slug": "unknown",
+   "no": 16,
+   "title": "Η γοητεία του Αγνώστου",
+   "subtitle": "",
+   "gloss": "The Allure of the Unknown",
+   "lang": "el",
+   "subject": "Philosophy",
+   "series": null,
+   "volume": null,
+   "authors": [
+    "Αναστάσιος Βουδούρης"
+   ],
+   "desc": null,
+   "desc_el": null,
+   "scope": null,
+   "chapters": [],
+   "chapters_style": "chapters",
+   "chapters_label": null,
+   "atlas": [
+    "knowledge",
+    "inquiry"
+   ],
+   "cover": null,
+   "emblem": "door",
+   "status": "in-preparation"
+  }
+ ]
+}

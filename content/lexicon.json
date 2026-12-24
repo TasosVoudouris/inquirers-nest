@@ -1,0 +1,952 @@
+{
+ "intro": "The words this library keeps using, with what they mean here and, where the word is Greek, what it meant first. Each entry points to the books of the Library and the articles of CryptoCave that take it further.",
+ "entries": [
+  {
+   "slug": "cryptography",
+   "term": "Cryptography",
+   "field": "Cryptography",
+   "el": "κρυπτός + γράφειν",
+   "tr": "kryptós + gráphein",
+   "root": "hidden + to write",
+   "def": "The study of communication in the presence of an adversary: keeping messages secret, detecting tampering, proving who sent them, and proving that these guarantees hold under stated assumptions.",
+   "cave_books": [
+    "start-here"
+   ],
+   "books": [
+    "cryptobible"
+   ],
+   "see": [
+    "cryptanalysis",
+    "steganography",
+    "cipher"
+   ]
+  },
+  {
+   "slug": "cryptanalysis",
+   "term": "Cryptanalysis",
+   "field": "Cryptography",
+   "el": "κρυπτός + ἀνάλυσις",
+   "tr": "kryptós + análysis",
+   "root": "hidden + a loosening, an undoing",
+   "def": "The study of how cryptographic schemes fail: recovering keys or messages, forging signatures, or measuring how much work an attack needs. Every trusted scheme is one that has survived it.",
+   "cave": [
+    "attack",
+    "cryptanalysis"
+   ],
+   "cave_books": [
+    "breaking-rsa"
+   ],
+   "see": [
+    "cryptography",
+    "side-channel",
+    "lattice"
+   ]
+  },
+  {
+   "slug": "steganography",
+   "term": "Steganography",
+   "field": "Cryptography",
+   "el": "στεγανός + γράφειν",
+   "tr": "steganós + gráphein",
+   "root": "covered, watertight + to write",
+   "def": "Hiding that a message exists at all, for example inside the noise of an image, where cryptography only hides what the message says.",
+   "see": [
+    "cryptography"
+   ]
+  },
+  {
+   "slug": "cipher",
+   "term": "Cipher",
+   "field": "Cryptography",
+   "origin": "From Arabic ṣifr, \"empty, zero\", through Medieval Latin cifra; the same word gave English \"zero\". Not Greek.",
+   "def": "A pair of algorithms that turn plaintext into ciphertext under a key and back again. Its security should rest on the key alone, never on the design being secret (Kerckhoffs' principle).",
+   "cave": [
+    "cipher"
+   ],
+   "cave_books": [
+    "symmetric"
+   ],
+   "see": [
+    "symmetric",
+    "cryptography"
+   ]
+  },
+  {
+   "slug": "symmetric",
+   "term": "Symmetric cryptography",
+   "field": "Cryptography",
+   "el": "σύμμετρος, from σύν + μέτρον",
+   "tr": "sýmmetros, from sýn + métron",
+   "root": "of the same measure: together + measure",
+   "def": "Cryptography in which both sides hold the same secret key: block ciphers, stream ciphers, MACs and authenticated encryption. Fast, and the workhorse of every secure connection once a key is agreed.",
+   "cave_books": [
+    "symmetric"
+   ],
+   "see": [
+    "asymmetric",
+    "cipher",
+    "hash-function"
+   ]
+  },
+  {
+   "slug": "asymmetric",
+   "term": "Public-key cryptography",
+   "field": "Cryptography",
+   "el": "ἀσύμμετρος",
+   "tr": "asýmmetros",
+   "root": "without common measure",
+   "def": "Cryptography with a key pair: a public key anyone may use to encrypt or verify, and a private key only its owner holds to decrypt or sign. It solves the problem symmetric cryptography cannot: agreeing on a key with a stranger.",
+   "cave_books": [
+    "public-key"
+   ],
+   "see": [
+    "symmetric",
+    "signature",
+    "diffie-hellman",
+    "trapdoor"
+   ]
+  },
+  {
+   "slug": "protocol",
+   "term": "Protocol",
+   "field": "Cryptography",
+   "el": "πρωτόκολλον, from πρῶτος + κόλλα",
+   "tr": "prōtókollon, from prôtos + kólla",
+   "root": "the first sheet glued on: first + glue",
+   "def": "A fixed exchange of messages between parties with a stated goal, such as agreeing on a key or proving an identity. The Greek word named the leaf glued to the front of a papyrus roll that recorded what the roll contained.",
+   "cave": [
+    "handshake",
+    "protocol"
+   ],
+   "see": [
+    "diffie-hellman",
+    "zero-knowledge"
+   ]
+  },
+  {
+   "slug": "hash-function",
+   "term": "Hash function",
+   "field": "Cryptography",
+   "origin": "From French hacher, \"to chop\". Not Greek.",
+   "def": "A function that maps input of any length to a short fixed-length digest, so that finding two inputs with the same digest, or an input for a given digest, is infeasible. Hash functions are among the few primitives already believed safe against quantum computers.",
+   "cave": [
+    "hash"
+   ],
+   "see": [
+    "merkle-tree",
+    "signature",
+    "entropy"
+   ]
+  },
+  {
+   "slug": "entropy",
+   "term": "Entropy",
+   "field": "Cryptography",
+   "el": "ἐντροπία, from ἐν + τροπή",
+   "tr": "entropía, from en + tropḗ",
+   "root": "a turning within: in + turning, transformation",
+   "def": "In cryptography, the unpredictability of a value measured in bits; a key is only as strong as the entropy that went into it. Clausius coined the word in 1865 for thermodynamics; Shannon carried it into information theory.",
+   "cave": [
+    "entropy",
+    "random number",
+    "PRNG"
+   ],
+   "see": [
+    "nonce",
+    "hash-function"
+   ]
+  },
+  {
+   "slug": "nonce",
+   "term": "Nonce",
+   "field": "Cryptography",
+   "origin": "From the old English phrase \"for the nonce\", for this once. Not Greek.",
+   "def": "A value that must be used only once under a given key. Repeating a nonce can destroy a scheme completely, as in stream ciphers and ECDSA.",
+   "cave": [
+    "nonce"
+   ],
+   "see": [
+    "entropy",
+    "signature"
+   ]
+  },
+  {
+   "slug": "trapdoor",
+   "term": "Trapdoor function",
+   "field": "Cryptography",
+   "def": "A function that is easy to compute and hard to invert, unless one holds a secret, the trapdoor, that makes inversion easy. RSA is the classic example.",
+   "cave": [
+    "trapdoor",
+    "RSA"
+   ],
+   "cave_books": [
+    "public-key"
+   ],
+   "see": [
+    "asymmetric",
+    "lattice"
+   ]
+  },
+  {
+   "slug": "signature",
+   "term": "Digital signature",
+   "field": "Cryptography",
+   "def": "A value only the private-key holder can produce for a message and anyone can check with the public key. It gives integrity and authenticity, and lets a third party verify who signed.",
+   "cave": [
+    "signature"
+   ],
+   "see": [
+    "asymmetric",
+    "certificate",
+    "hash-function"
+   ]
+  },
+  {
+   "slug": "certificate",
+   "term": "Certificate",
+   "field": "Cryptography",
+   "origin": "From Latin certificare, \"to make certain\". Not Greek.",
+   "def": "A signed statement binding a public key to a name, issued by a certification authority. Chains of certificates are how a browser decides that a server is who it claims to be.",
+   "cave": [
+    "certificate",
+    "X.509"
+   ],
+   "cave_books": [
+    "certificates-and-tls",
+    "pq-pki-practice",
+    "certificates-by-hand"
+   ],
+   "see": [
+    "signature",
+    "merkle-tree",
+    "trust"
+   ]
+  },
+  {
+   "slug": "merkle-tree",
+   "term": "Merkle tree",
+   "field": "Cryptography",
+   "def": "A binary tree of hashes whose single root commits to every leaf, so that membership of one leaf can be proved with a short path of hashes. Named after Ralph Merkle; the basis of Certificate Transparency and Merkle Tree Certificates.",
+   "cave": [
+    "Merkle Tree"
+   ],
+   "see": [
+    "hash-function",
+    "certificate",
+    "commitment"
+   ],
+   "cave_urls": [
+    "https://tasosvoudouris.github.io/books/pq-pki-practice/two-implementations-one-set-of-bytes/",
+    "https://tasosvoudouris.github.io/root/08-landmarks-you-can-check/"
+   ]
+  },
+  {
+   "slug": "homomorphic-encryption",
+   "term": "Homomorphic encryption",
+   "field": "Cryptography",
+   "el": "ὁμός + μορφή",
+   "tr": "homós + morphḗ",
+   "root": "same + form",
+   "def": "Encryption that lets one compute on ciphertexts, so that decrypting the result gives the result of the same computation on the plaintexts. The name says the structure is preserved: the operation keeps its form through encryption.",
+   "cave": [
+    "homomorphic"
+   ],
+   "see": [
+    "isomorphism",
+    "lattice"
+   ]
+  },
+  {
+   "slug": "zero-knowledge",
+   "term": "Zero-knowledge proof",
+   "field": "Cryptography",
+   "def": "A proof that convinces a verifier that a statement is true while revealing nothing else, not even how the prover knows it. Formalised by Goldwasser, Micali and Rackoff in 1985.",
+   "cave": [
+    "zero-knowledge",
+    "SNARK"
+   ],
+   "cave_books": [
+    "proofs-and-encrypted-computation"
+   ],
+   "books": [
+    "zkp-bible"
+   ],
+   "see": [
+    "commitment",
+    "protocol"
+   ]
+  },
+  {
+   "slug": "commitment",
+   "term": "Commitment",
+   "field": "Cryptography",
+   "def": "A digital sealed envelope: one fixes a value now, cannot change it later (binding), and the others learn nothing about it until it is opened (hiding).",
+   "cave": [
+    "commitment"
+   ],
+   "see": [
+    "zero-knowledge",
+    "merkle-tree",
+    "secret-sharing"
+   ]
+  },
+  {
+   "slug": "secret-sharing",
+   "term": "Secret sharing",
+   "field": "Cryptography",
+   "def": "Splitting a secret into shares so that any authorised group can rebuild it and any smaller group learns nothing. Shamir's scheme hides the secret as the constant term of a random polynomial.",
+   "cave": [
+    "secret sharing",
+    "Shamir"
+   ],
+   "cave_books": [
+    "distributed"
+   ],
+   "books": [
+    "multiparty-magic"
+   ],
+   "see": [
+    "threshold",
+    "polynomial"
+   ]
+  },
+  {
+   "slug": "threshold",
+   "term": "Threshold cryptography",
+   "field": "Cryptography",
+   "def": "Spreading a key among several parties so that any t of n can sign or decrypt together and no smaller group can, removing the single point of trust.",
+   "cave": [
+    "threshold",
+    "FROST"
+   ],
+   "cave_books": [
+    "distributed"
+   ],
+   "see": [
+    "secret-sharing",
+    "signature"
+   ]
+  },
+  {
+   "slug": "side-channel",
+   "term": "Side channel",
+   "field": "Cryptography",
+   "def": "Information an implementation leaks through how it runs rather than what it outputs: time, power, sound, cache behaviour. A mathematically sound scheme can be broken through its side channels.",
+   "cave": [
+    "side channel",
+    "timing",
+    "constant-time"
+   ],
+   "see": [
+    "cryptanalysis"
+   ]
+  },
+  {
+   "slug": "oracle",
+   "term": "Oracle",
+   "field": "Cryptography",
+   "origin": "From Latin oraculum, from orare, \"to speak, to pray\". The Greek equivalent was μαντεῖον.",
+   "def": "A black box that answers queries. Proofs assume idealised oracles, such as the random oracle for a hash function; attacks exploit real ones, such as a server that reveals whether padding was valid.",
+   "cave": [
+    "oracle"
+   ],
+   "see": [
+    "hash-function",
+    "cryptanalysis"
+   ]
+  },
+  {
+   "slug": "anonymity",
+   "term": "Anonymity",
+   "field": "Cryptography",
+   "el": "ἀνώνυμος, from ἀ- + ὄνομα",
+   "tr": "anṓnymos, from a- + ónoma",
+   "root": "nameless: without + name",
+   "def": "Acting without being identifiable within a group. Related but different: unlinkability, where two actions cannot be tied to the same actor even when neither is named.",
+   "cave": [
+    "selective disclosure",
+    "observer",
+    "Client Hello"
+   ],
+   "see": [
+    "zero-knowledge"
+   ]
+  },
+  {
+   "slug": "diffie-hellman",
+   "term": "Diffie–Hellman",
+   "field": "Cryptography",
+   "def": "The 1976 protocol by which two parties agree on a shared secret over a public channel, each combining their own secret with the other's public value. Its security rests on the discrete logarithm problem.",
+   "cave": [
+    "Diffie-Hellman",
+    "Diffie–Hellman"
+   ],
+   "see": [
+    "logarithm",
+    "asymmetric",
+    "protocol"
+   ]
+  },
+  {
+   "slug": "post-quantum",
+   "term": "Post-quantum cryptography",
+   "field": "Cryptography",
+   "def": "Public-key cryptography built on problems believed hard even for quantum computers, such as lattices and hash functions, to replace RSA and elliptic curves before large quantum computers exist.",
+   "cave": [
+    "post-quantum",
+    "ML-KEM"
+   ],
+   "cave_books": [
+    "lattices-post-quantum",
+    "pq-pki-practice"
+   ],
+   "books": [
+    "pqc-thesis",
+    "lattices"
+   ],
+   "see": [
+    "lattice",
+    "hash-function",
+    "isogeny"
+   ]
+  },
+  {
+   "slug": "lattice",
+   "term": "Lattice",
+   "field": "Mathematics",
+   "origin": "From Old French lattis, a framework of crossed laths. Not Greek.",
+   "def": "The set of all integer combinations of some linearly independent vectors: a regular grid of points in space. Finding short vectors in a lattice of high dimension is hard, and post-quantum cryptography is built on that hardness.",
+   "cave": [
+    "lattice",
+    "LWE"
+   ],
+   "cave_books": [
+    "lattices-post-quantum"
+   ],
+   "books": [
+    "lattices"
+   ],
+   "see": [
+    "post-quantum",
+    "orthogonal"
+   ]
+  },
+  {
+   "slug": "isogeny",
+   "term": "Isogeny",
+   "field": "Mathematics",
+   "el": "ἴσος + γένος",
+   "tr": "ísos + génos",
+   "root": "equal + kind, birth",
+   "def": "A map between elliptic curves that respects their group structure and has a finite kernel. Isogeny-based cryptography walks between curves along such maps.",
+   "cave": [
+    "isogeny"
+   ],
+   "see": [
+    "elliptic-curve",
+    "group"
+   ]
+  },
+  {
+   "slug": "algorithm",
+   "term": "Algorithm",
+   "field": "Mathematics",
+   "origin": "From the name of al-Khwārizmī, the ninth-century Persian mathematician, Latinised as Algoritmi. The spelling with -th- came later, by association with Greek ἀριθμός (arithmós, number).",
+   "def": "A finite, precise procedure that turns an input into an output in a bounded number of steps.",
+   "see": [
+    "arithmetic",
+    "logarithm"
+   ]
+  },
+  {
+   "slug": "arithmetic",
+   "term": "Arithmetic",
+   "field": "Mathematics",
+   "el": "ἀριθμητικὴ τέχνη, from ἀριθμός",
+   "tr": "arithmētikḕ téchnē, from arithmós",
+   "root": "the art of number",
+   "def": "The study of whole numbers and their operations. For the Greeks, arithmetic studied number itself, while calculation for trade was a separate craft, λογιστική.",
+   "cave_books": [
+    "mathematics"
+   ],
+   "books": [
+    "number-theory"
+   ],
+   "see": [
+    "modular-arithmetic",
+    "prime"
+   ]
+  },
+  {
+   "slug": "modular-arithmetic",
+   "term": "Modular arithmetic",
+   "field": "Mathematics",
+   "origin": "From Latin modulus, \"small measure\", the term Gauss used in 1801. Not Greek.",
+   "def": "Arithmetic on a clock: numbers wrap around after reaching the modulus n, so that only remainders on division by n matter. Almost all public-key cryptography computes this way.",
+   "cave": [
+    "modular"
+   ],
+   "books": [
+    "number-theory"
+   ],
+   "see": [
+    "arithmetic",
+    "group",
+    "cyclotomic"
+   ]
+  },
+  {
+   "slug": "prime",
+   "term": "Prime number",
+   "field": "Mathematics",
+   "origin": "From Latin primus, \"first\", translating Greek πρῶτος ἀριθμός (prôtos arithmós), Euclid's \"first number\".",
+   "def": "A whole number greater than 1 whose only divisors are 1 and itself. Euclid proved there are infinitely many; RSA depends on how hard it is to recover two large primes from their product.",
+   "cave": [
+    "prime"
+   ],
+   "books": [
+    "number-theory"
+   ],
+   "see": [
+    "arithmetic",
+    "trapdoor"
+   ]
+  },
+  {
+   "slug": "logarithm",
+   "term": "Logarithm",
+   "field": "Mathematics",
+   "el": "λόγος + ἀριθμός",
+   "tr": "lógos + arithmós",
+   "root": "ratio + number",
+   "def": "The exponent to which a base must be raised to give a number. Napier coined the word in 1614. In a finite group the discrete logarithm is easy to define and, in well-chosen groups, hard to compute.",
+   "cave": [
+    "Discrete Logarithm"
+   ],
+   "see": [
+    "diffie-hellman",
+    "group",
+    "logos"
+   ]
+  },
+  {
+   "slug": "group",
+   "term": "Group",
+   "field": "Mathematics",
+   "def": "A set with one associative operation, an identity and inverses. Groups are the common language of symmetry, and of nearly every public-key scheme.",
+   "cave": [
+    "Group"
+   ],
+   "books": [
+    "group-theory"
+   ],
+   "see": [
+    "ring",
+    "isomorphism"
+   ]
+  },
+  {
+   "slug": "ring",
+   "term": "Ring",
+   "field": "Mathematics",
+   "def": "A set with addition and multiplication that behave as they do for the integers, though multiplication need not have inverses. Lattice schemes compute in polynomial rings.",
+   "cave": [
+    "ring"
+   ],
+   "books": [
+    "ring-theory"
+   ],
+   "see": [
+    "group",
+    "field",
+    "polynomial"
+   ]
+  },
+  {
+   "slug": "field",
+   "term": "Field",
+   "field": "Mathematics",
+   "def": "A ring in which every non-zero element has a multiplicative inverse, so one can divide. Finite fields, with a prime power of elements, are where elliptic-curve cryptography and AES live.",
+   "cave": [
+    "finite field"
+   ],
+   "books": [
+    "field-theory"
+   ],
+   "see": [
+    "ring",
+    "elliptic-curve"
+   ]
+  },
+  {
+   "slug": "isomorphism",
+   "term": "Isomorphism",
+   "field": "Mathematics",
+   "el": "ἴσος + μορφή",
+   "tr": "ísos + morphḗ",
+   "root": "equal + form",
+   "def": "A structure-preserving map with a structure-preserving inverse. Two isomorphic objects are the same object written in different notation.",
+   "cave": [
+    "isomorphism"
+   ],
+   "books": [
+    "group-theory"
+   ],
+   "see": [
+    "homomorphic-encryption",
+    "group"
+   ]
+  },
+  {
+   "slug": "polynomial",
+   "term": "Polynomial",
+   "field": "Mathematics",
+   "el": "πολύς + Latin nomen",
+   "tr": "polýs + nomen",
+   "root": "many + name, term (a hybrid word, formed on the model of binomial)",
+   "def": "A sum of terms, each a coefficient times a power of a variable. Polynomials carry secrets in Shamir sharing, codes in error correction, and whole computations in modern proof systems.",
+   "cave": [
+    "polynomial"
+   ],
+   "see": [
+    "secret-sharing",
+    "ring",
+    "cyclotomic"
+   ]
+  },
+  {
+   "slug": "cyclotomic",
+   "term": "Cyclotomic",
+   "field": "Mathematics",
+   "el": "κύκλος + τομή",
+   "tr": "kýklos + tomḗ",
+   "root": "circle + cutting",
+   "def": "Concerning the roots of unity, the points that cut the unit circle into equal arcs. Cyclotomic rings are where Kyber and Dilithium (ML-KEM and ML-DSA) do their arithmetic.",
+   "cave": [
+    "cyclotomic"
+   ],
+   "see": [
+    "polynomial",
+    "ring",
+    "lattice"
+   ]
+  },
+  {
+   "slug": "elliptic-curve",
+   "term": "Elliptic curve",
+   "field": "Mathematics",
+   "el": "ἔλλειψις",
+   "tr": "élleipsis",
+   "root": "a falling short",
+   "def": "A curve y² = x³ + ax + b whose points form a group. It is not an ellipse: the name comes from the elliptic integrals that measure the arc of an ellipse, which led to these curves. Apollonius had named the ellipse for the way it falls short of the parabola.",
+   "cave": [
+    "Weierstrass",
+    "j-Invariant",
+    "ECDSA"
+   ],
+   "books": [
+    "elliptic-curves"
+   ],
+   "see": [
+    "group",
+    "field",
+    "isogeny"
+   ]
+  },
+  {
+   "slug": "orthogonal",
+   "term": "Orthogonal",
+   "field": "Mathematics",
+   "el": "ὀρθός + γωνία",
+   "tr": "orthós + gōnía",
+   "root": "right, straight + angle",
+   "def": "At right angles; for vectors, having zero inner product. Gram–Schmidt makes a basis orthogonal, and lattice reduction tries to come as close to that as the lattice allows.",
+   "cave": [
+    "Gram-Schmidt",
+    "orthogonal"
+   ],
+   "books": [
+    "linear-algebra"
+   ],
+   "see": [
+    "lattice"
+   ]
+  },
+  {
+   "slug": "geometry",
+   "term": "Geometry",
+   "field": "Mathematics",
+   "el": "γῆ + μέτρον",
+   "tr": "gê + métron",
+   "root": "earth + measure",
+   "def": "The study of space, shape and measurement. It began, Herodotus says, with re-measuring the fields of Egypt after the Nile floods, and became for Euclid the model of knowledge built from axioms.",
+   "books": [
+    "geometries"
+   ],
+   "see": [
+    "axiom",
+    "theorem"
+   ]
+  },
+  {
+   "slug": "parameter",
+   "term": "Parameter",
+   "field": "Mathematics",
+   "el": "παρά + μέτρον",
+   "tr": "pará + métron",
+   "root": "beside + measure",
+   "def": "A quantity fixed for a given instance but free to vary between instances, such as a modulus, a dimension or a security level. Choosing parameters is where cryptographic theory meets engineering.",
+   "see": [
+    "lattice",
+    "post-quantum"
+   ]
+  },
+  {
+   "slug": "axiom",
+   "term": "Axiom",
+   "field": "Mathematics",
+   "el": "ἀξίωμα, from ἄξιος",
+   "tr": "axíōma, from áxios",
+   "root": "that which is thought worthy: worthy",
+   "def": "A statement accepted without proof, from which the rest of a theory is derived. Euclid's postulates are the classic example; set theory gives the modern ones.",
+   "books": [
+    "geometries"
+   ],
+   "see": [
+    "theorem",
+    "lemma",
+    "hypothesis"
+   ]
+  },
+  {
+   "slug": "theorem",
+   "term": "Theorem",
+   "field": "Mathematics",
+   "el": "θεώρημα, from θεωρεῖν",
+   "tr": "theṓrēma, from theōreîn",
+   "root": "a thing looked at, a spectacle: to behold",
+   "def": "A statement proved from axioms and earlier results. The word keeps the sense of contemplation: a theorem is something one has come to see.",
+   "see": [
+    "axiom",
+    "lemma",
+    "theory"
+   ]
+  },
+  {
+   "slug": "lemma",
+   "term": "Lemma",
+   "field": "Mathematics",
+   "el": "λῆμμα, from λαμβάνειν",
+   "tr": "lêmma, from lambánein",
+   "root": "something taken: to take",
+   "def": "A result proved on the way to a larger one, taken for granted once established.",
+   "see": [
+    "theorem",
+    "axiom"
+   ]
+  },
+  {
+   "slug": "hypothesis",
+   "term": "Hypothesis",
+   "field": "Mathematics",
+   "el": "ὑπόθεσις",
+   "tr": "hypóthesis",
+   "root": "a placing under, a foundation",
+   "def": "An assumption placed beneath an argument. Cryptographic security proofs are conditional on hypotheses such as \"factoring is hard\", and are only as good as those hypotheses.",
+   "see": [
+    "axiom",
+    "theorem",
+    "trapdoor"
+   ]
+  },
+  {
+   "slug": "paradox",
+   "term": "Paradox",
+   "field": "Mathematics",
+   "el": "παράδοξος, from παρά + δόξα",
+   "tr": "parádoxos, from pará + dóxa",
+   "root": "contrary to expectation: beside, against + opinion",
+   "def": "A conclusion that seems impossible but follows from accepted premises. The Banach–Tarski paradox, which cuts a ball into pieces that reassemble into two balls, is one such result.",
+   "books": [
+    "geometries"
+   ],
+   "see": [
+    "doxa",
+    "aporia"
+   ]
+  },
+  {
+   "slug": "aporia",
+   "term": "Aporia",
+   "field": "Philosophy",
+   "el": "ἀπορία, from ἀ- + πόρος",
+   "tr": "aporía, from a- + póros",
+   "root": "without a passage: without + way, crossing",
+   "def": "The state of being at a loss, when every way through an argument seems blocked. In Plato's dialogues it is not a failure but the beginning of inquiry: one must first know that one does not know.",
+   "books": [
+    "aporia"
+   ],
+   "see": [
+    "elenchus",
+    "thaumazein",
+    "paradox"
+   ]
+  },
+  {
+   "slug": "thaumazein",
+   "term": "Wonder",
+   "field": "Philosophy",
+   "el": "θαυμάζειν",
+   "tr": "thaumázein",
+   "root": "to wonder, to marvel",
+   "def": "The astonishment from which, according to Plato and Aristotle, philosophy begins: noticing that something ordinary is not understood at all.",
+   "books": [
+    "unknown"
+   ],
+   "see": [
+    "aporia",
+    "episteme"
+   ]
+  },
+  {
+   "slug": "episteme",
+   "term": "Epistēmē",
+   "field": "Philosophy",
+   "el": "ἐπιστήμη",
+   "tr": "epistḗmē",
+   "root": "knowledge, understanding",
+   "def": "Knowledge in the strict sense: grasped together with its reasons, and so stable. Plato sets it against δόξα, opinion that may be true but cannot account for itself.",
+   "books": [
+    "aporia"
+   ],
+   "see": [
+    "doxa",
+    "logos",
+    "theorem"
+   ]
+  },
+  {
+   "slug": "doxa",
+   "term": "Doxa",
+   "field": "Philosophy",
+   "el": "δόξα, from δοκεῖν",
+   "tr": "dóxa, from dokeîn",
+   "root": "opinion, belief: to seem",
+   "def": "Opinion, what seems so. It may be right or wrong, but it cannot give its reasons. The same word later meant glory, the opinion others hold of you.",
+   "see": [
+    "episteme",
+    "paradox"
+   ]
+  },
+  {
+   "slug": "logos",
+   "term": "Logos",
+   "field": "Philosophy",
+   "el": "λόγος, from λέγειν",
+   "tr": "lógos, from légein",
+   "root": "word, account, reason, ratio: to say, to gather",
+   "def": "One of the richest Greek words: a spoken word, an argument, the reason of a thing, a proportion. For Heraclitus, the order that runs through everything. It survives in every -logy and in the logarithm.",
+   "see": [
+    "logarithm",
+    "episteme",
+    "dialectic"
+   ]
+  },
+  {
+   "slug": "method",
+   "term": "Method",
+   "field": "Philosophy",
+   "el": "μέθοδος, from μετά + ὁδός",
+   "tr": "méthodos, from metá + hodós",
+   "root": "a way after, a pursuit: after + road",
+   "def": "A road followed in pursuit of something; then an ordered way of inquiry. A method is a route that others can walk again and check.",
+   "see": [
+    "elenchus",
+    "heuristic"
+   ]
+  },
+  {
+   "slug": "elenchus",
+   "term": "Elenchus",
+   "field": "Philosophy",
+   "el": "ἔλεγχος",
+   "tr": "élenchos",
+   "root": "cross-examination, refutation, test",
+   "def": "The Socratic way of testing a claim: draw out what it commits one to, until it agrees with itself or breaks. A security proof by reduction is a close relative, since it shows that breaking the scheme would break something else.",
+   "see": [
+    "aporia",
+    "method",
+    "dialectic"
+   ]
+  },
+  {
+   "slug": "dialectic",
+   "term": "Dialectic",
+   "field": "Philosophy",
+   "el": "διαλεκτικὴ τέχνη, from διαλέγεσθαι",
+   "tr": "dialektikḕ téchnē, from dialégesthai",
+   "root": "the art of conversation: to talk something through",
+   "def": "Reaching understanding through question and answer, by examining and refining positions together. For Plato it was the highest method of philosophy.",
+   "see": [
+    "elenchus",
+    "logos"
+   ]
+  },
+  {
+   "slug": "heuristic",
+   "term": "Heuristic",
+   "field": "Philosophy",
+   "el": "εὑρίσκειν",
+   "tr": "heurískein",
+   "root": "to find (as in εὕρηκα, \"I have found it\")",
+   "def": "A rule that helps one find an answer without guaranteeing it. Much practical cryptanalysis, such as estimating how lattice reduction behaves, rests on heuristics checked against experiment.",
+   "see": [
+    "method",
+    "cryptanalysis"
+   ]
+  },
+  {
+   "slug": "aletheia",
+   "term": "Alētheia",
+   "field": "Philosophy",
+   "el": "ἀλήθεια",
+   "tr": "alḗtheia",
+   "root": "truth; often read as ἀ- + λήθη (a- + lḗthē), \"un-forgetting, un-concealment\"",
+   "def": "Truth. Heidegger made famous the reading of the word as unconcealment, what comes out of hiding; philologists debate whether that is what the Greeks heard in it. Either way, it suits a library that also keeps a cave.",
+   "see": [
+    "episteme",
+    "cryptography"
+   ]
+  },
+  {
+   "slug": "theory",
+   "term": "Theory",
+   "field": "Philosophy",
+   "el": "θεωρία, from θεωρός",
+   "tr": "theōría, from theōrós",
+   "root": "a looking at, contemplation: a spectator, an envoy sent to a festival",
+   "def": "Originally the act of going to see, as an envoy went to watch a festival; then contemplation; then an ordered body of knowledge seen as a whole.",
+   "see": [
+    "theorem",
+    "episteme"
+   ]
+  },
+  {
+   "slug": "trust",
+   "term": "Trust",
+   "field": "Philosophy",
+   "el": "πίστις",
+   "tr": "pístis",
+   "root": "trust, faith, a pledge; also a proof or means of persuasion",
+   "def": "The Greek word for trust also meant proof, a means of persuasion in Aristotle's Rhetoric. Public-key infrastructure lives in that double sense: trust that has to be backed by something that can be checked.",
+   "cave": [
+    "trust anchor",
+    "Root of Trust"
+   ],
+   "see": [
+    "certificate",
+    "signature"
+   ]
+  }
+ ]
+}

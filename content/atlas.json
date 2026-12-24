@@ -1,0 +1,152 @@
+{
+ "territories": [
+  {
+   "slug": "foundations",
+   "name": "Mathematical Foundations",
+   "field": "Mathematics",
+   "desc": "Sets, functions, algebra and the structures that make precise reasoning possible.",
+   "books": [
+    "cryptobible",
+    "zkp-bible",
+    "elliptic-curves",
+    "field-theory",
+    "atom-to-infinity",
+    "number-theory",
+    "linear-algebra",
+    "group-theory",
+    "ring-theory",
+    "lattices",
+    "quantum-theory"
+   ],
+   "cave": [
+    "start-here",
+    "mathematics"
+   ]
+  },
+  {
+   "slug": "algebra",
+   "name": "Algebra & Geometry",
+   "field": "Mathematics",
+   "desc": "From finite fields and polynomial arithmetic to elliptic curves and geometric structures.",
+   "books": [
+    "elliptic-curves",
+    "zkp-bible",
+    "field-theory",
+    "number-theory",
+    "linear-algebra",
+    "group-theory",
+    "ring-theory",
+    "lattices",
+    "geometries"
+   ],
+   "cave": [
+    "mathematics",
+    "lattices-post-quantum"
+   ]
+  },
+  {
+   "slug": "cryptography",
+   "name": "Cryptographic Constructions",
+   "field": "Cryptography",
+   "desc": "Primitives, protocols, security assumptions and the reasoning behind their design.",
+   "books": [
+    "cryptobible",
+    "elliptic-curves",
+    "multiparty-magic",
+    "pqc-thesis",
+    "lattices",
+    "quantum-theory"
+   ],
+   "cave": [
+    "symmetric",
+    "public-key",
+    "breaking-rsa",
+    "lattices-post-quantum",
+    "distributed",
+    "certificates-and-tls",
+    "pq-pki-practice",
+    "certificates-by-hand"
+   ]
+  },
+  {
+   "slug": "proofs",
+   "name": "Proof & Verification",
+   "field": "Cryptography",
+   "desc": "The distinction between proving a statement, verifying it and revealing its witness.",
+   "books": [
+    "zkp-bible",
+    "cryptobible",
+    "multiparty-magic",
+    "pqc-thesis"
+   ],
+   "cave": [
+    "proofs-and-encrypted-computation",
+    "distributed"
+   ]
+  },
+  {
+   "slug": "knowledge",
+   "name": "Knowledge & Understanding",
+   "field": "Philosophy",
+   "desc": "What it means to understand an idea, and how inquiry changes our relation to knowledge.",
+   "books": [
+    "atom-to-infinity",
+    "aporia",
+    "unknown"
+   ]
+  },
+  {
+   "slug": "inquiry",
+   "name": "The Practice of Inquiry",
+   "field": "Philosophy",
+   "desc": "Doubt, curiosity, examples and counterexamples as tools for exploration.",
+   "books": [
+    "atom-to-infinity",
+    "aporia",
+    "unknown"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "foundations",
+   "to": "algebra",
+   "note": "Algebra and geometry build on mathematical structures."
+  },
+  {
+   "from": "foundations",
+   "to": "cryptography",
+   "note": "Cryptographic security relies on precisely stated mathematical problems."
+  },
+  {
+   "from": "algebra",
+   "to": "proofs",
+   "note": "Polynomial and algebraic relations underlie many proof systems."
+  },
+  {
+   "from": "algebra",
+   "to": "cryptography",
+   "note": "Finite fields and elliptic curves support cryptographic constructions."
+  },
+  {
+   "from": "cryptography",
+   "to": "proofs",
+   "note": "Proof systems are cryptographic constructions with specialised security properties."
+  },
+  {
+   "from": "proofs",
+   "to": "knowledge",
+   "note": "A conceptual bridge: formal verification and human understanding are distinct notions of knowledge."
+  },
+  {
+   "from": "knowledge",
+   "to": "inquiry",
+   "note": "Questions and counterexamples test the depth of understanding."
+  },
+  {
+   "from": "inquiry",
+   "to": "foundations",
+   "note": "Examples and precise definitions help turn questions into mathematical statements."
+  }
+ ]
+}
